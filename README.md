@@ -42,7 +42,7 @@ I enjoy going beyond using pre-built models: experimenting with their architectu
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">01 · Supervised Machine Learning</h3>
+<h3 align="center">01 · Supervised ML</h3>
 
 <p align="center">
 <img src="https://img.shields.io/badge/ML-3776AB?style=flat-square&logo=scikitlearn&logoColor=white" />
