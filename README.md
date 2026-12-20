@@ -87,6 +87,7 @@ I enjoy going beyond using pre-built models: experimenting with their architectu
 - Image classification
 - YOLO models
 - OpenCV and image processing
+- OCR
 
 </td>
 <td width="50%" valign="top">
@@ -157,7 +158,7 @@ I enjoy going beyond using pre-built models: experimenting with their architectu
 ### Backend & Development Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,git,github,docker,vscode,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,git,github,docker,vscode&theme=dark" />
 <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
@@ -170,9 +171,9 @@ I enjoy going beyond using pre-built models: experimenting with their architectu
 
 | Project | Description |
 |---|---|
-| **Foreigner AI** | RAG-powered assistant designed to help international students and foreigners understand Korean immigration and visa information. |
+| **K-Bridge AI** | RAG-powered assistant designed to help international students and foreigners understand Korean immigration and visa information. |
 | **Medical AI** | Personal health assistant using SmolLM2, fine-tuning, SFT, DPO and RLHF experiments. |
-| **CyberGuide AI** | Cybersecurity research assistant built around a curated knowledge base and RAG architecture. |
+| **CyberGuide AI (coming soon)** | Cybersecurity research assistant built around a curated knowledge base and RAG architecture. |
 
 ### 👁️ Computer Vision
 
@@ -185,7 +186,7 @@ I enjoy going beyond using pre-built models: experimenting with their architectu
 
 ### 📊 Supervised Machine Learning
 
-**5+ projects** covering regression, classification, preprocessing, feature engineering, model evaluation, and predictive modeling.
+**5+ projects** covering regression, classification, multi-class classification, preprocessing, feature engineering, 20+ algorithms, model evaluation, and predictive modeling.
 
 ---
 
