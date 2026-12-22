@@ -1,4 +1,4 @@
-# <div align="center">Ali | AI/ML Engineer</div>
+# <div align="center">AI/ML Engineer</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,35:172554,70:164E63,100:0891B2&height=220&section=header&text=ALI&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Intelligent%20Systems&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
