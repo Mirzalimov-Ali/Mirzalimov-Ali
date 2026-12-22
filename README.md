@@ -48,7 +48,7 @@ I enjoy going beyond using pre-built models: experimenting with their architectu
 <img src="https://img.shields.io/badge/ML-3776AB?style=flat-square&logo=scikitlearn&logoColor=white" />
 </p>
 
-- 5+ Machine Learning projects
+- 11+ Machine Learning projects
 - Regression and classification
 - Data preprocessing
 - Feature engineering
